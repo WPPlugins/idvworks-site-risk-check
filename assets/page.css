@@ -1,0 +1,141 @@
+.idvworks-site-risk-check {
+	max-width: 960px;
+}
+
+.idvworks-site-risk-check [hidden] {
+	display: none;
+}
+
+.idvworks-lead {
+	max-width: 70ch;
+	font-size: 15px;
+}
+
+.idvworks-columns {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 16px;
+}
+
+.idvworks-card {
+	margin: 16px 0 0;
+	padding: 4px 20px 12px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.idvworks-card ul {
+	margin-left: 18px;
+	list-style: disc;
+}
+
+.idvworks-message {
+	min-height: 1.5em;
+	font-weight: 600;
+}
+
+.idvworks-message.is-ok {
+	color: #0e7490;
+}
+
+.idvworks-message.is-error {
+	color: #b91c1c;
+}
+
+.idvworks-summary th {
+	width: 30%;
+	font-weight: 600;
+	text-align: left;
+	vertical-align: top;
+}
+
+.idvworks-summary ul {
+	max-height: 220px;
+	list-style: disc;
+	margin-bottom: 0;
+	overflow-y: auto;
+}
+
+.idvworks-site-risk-check details {
+	margin-top: 12px;
+}
+
+.idvworks-site-risk-check summary {
+	cursor: pointer;
+}
+
+.idvworks-site-risk-check pre {
+	max-height: 400px;
+	overflow: auto;
+	padding: 12px;
+	background: #f6f7f7;
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.idvworks-site-risk-check input[type="text"] {
+	box-sizing: border-box;
+	width: 25em;
+	max-width: 100%;
+}
+
+.idvworks-site-risk-check label {
+	display: block;
+	margin-bottom: 4px;
+	font-weight: 600;
+}
+
+.idvworks-found {
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.idvworks-card ul.idvworks-problems {
+	margin: 0;
+	list-style: none;
+}
+
+.idvworks-problems > li {
+	margin: 0;
+	padding: 12px 0;
+	border-top: 1px solid #dcdcde;
+}
+
+.idvworks-problems p {
+	margin: 4px 0;
+}
+
+.idvworks-problems ul {
+	max-height: 160px;
+	margin-bottom: 0;
+	overflow-y: auto;
+	overflow-wrap: anywhere;
+}
+
+.idvworks-problems ul li {
+	margin: 0;
+}
+
+.idvworks-badge {
+	display: inline-block;
+	margin-right: 8px;
+	padding: 0 8px;
+	border-radius: 10px;
+	color: #fff;
+	font-size: 12px;
+	line-height: 20px;
+	white-space: nowrap;
+}
+
+.idvworks-badge.is-high {
+	background: #b91c1c;
+}
+
+.idvworks-badge.is-medium {
+	background: #92400e;
+}
+
+.idvworks-badge.is-low {
+	background: #50575e;
+}
